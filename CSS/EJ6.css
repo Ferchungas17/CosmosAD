@@ -1,0 +1,64 @@
+body{
+    margin: 0;
+}
+
+#contenedor6{
+    height: 100vh;
+    display: flex;
+}
+
+.top-negro{
+    height: 10vh;
+    background-color: black;
+}
+
+.lado-izquierdo{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu{
+    flex: 3;
+    background-color: #6ab04c;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu div{
+    padding: 10px;
+    border-bottom: 1px solid white;
+}
+
+.azul-izq{
+    flex: 1;
+    background-color: #4A90E2;
+}
+
+/* LADO DERECHO */
+.contenido6{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.morado-top{
+    height: 20vh;
+    background-color: #8E44AD;
+}
+
+.rojo-centro{
+    flex: 1;
+    display: flex;
+}
+
+.rojo{
+    flex: 1;
+    background-color: #c0392b;
+    border: 1px solid black;
+}
+
+.beige{
+    height: 10vh;
+    background-color: #f5cba7;
+}

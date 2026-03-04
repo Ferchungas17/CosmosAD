@@ -1,0 +1,45 @@
+#contenedor5{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.caja-azul {
+    background: #4a90e2;
+    height: 120px;
+    display: flex;    
+    border: 1px solid black;
+}
+
+.caja-azul-pequena {
+    background: #4a90e2;
+    width: 200px;
+    border: 1px solid black;
+}
+.centro5{
+    flex: 1;
+    display: flex;
+    border: 1px solid black;
+}
+
+.morado-grande{
+    width: 75%;
+    background-color: #8E44AD;
+    border: 1px solid black;
+}
+
+.rojo{
+    width: 25%;
+    background-color: #e74c3c;
+}
+
+.bottom5{
+    height: 20vh;
+    display: flex;
+}
+
+.naranja{
+    flex: 1;
+    background-color: #F39C12;
+    border: 1px solid black;
+}
