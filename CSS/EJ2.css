@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+}
+
+/* Alturas */
+#encabezado{
+    height: 15vh;
+    background-color: rgb(4, 91, 204);
+}
+
+#contenido{
+    height: 70vh;
+    display: flex;   /* aquí está la clave */
+}
+
+#pie{
+    height: 15vh;
+    background-color: rgb(235, 137, 25);
+}
+
+/* Columnas */
+.lado{
+    width: 33.33%;
+    background-color: rgb(105, 32, 173);
+}
+
+.centro{
+    width: 33.33%;
+    background-color: rgb(223, 37, 37);
+}

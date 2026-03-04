@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+}
+
+#contenedor{
+    display: flex;
+    height: 100vh;
+}
+
+/* Columnas generales */
+.columna{
+    display: flex;
+    flex-direction: column;
+}
+
+/* Tamaños de columnas */
+.izquierda{
+    width: 15%;
+}
+
+.azul-completa{
+    width: 15%;
+    background-color: rgb(4, 91, 204);
+}
+
+.morado{
+    width: 40%;
+    background-color: rgb(105, 32, 173);
+}
+
+.derecha{
+    width: 30%;
+}
+
+/* Divisiones internas */
+
+.azul{
+    flex: 3;
+    background-color: rgb(4, 91, 204);
+}
+
+.rojo{
+    flex: 3;
+    background-color: rgb(223, 37, 37);
+}
+
+.naranja{
+    flex: 1;
+    background-color: rgb(235, 137, 25);
+}
